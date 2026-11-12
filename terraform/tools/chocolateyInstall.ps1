@@ -1,10 +1,10 @@
 ﻿$ErrorActionPreference = 'Stop'
 
 # DO NOT CHANGE THESE MANUALLY. USE update.ps1
-$url = 'https://releases.hashicorp.com/terraform/1.17.1/terraform_1.17.1_windows_386.zip'
-$url64 = 'https://releases.hashicorp.com/terraform/1.17.1/terraform_1.17.1_windows_amd64.zip'
-$checksum = '6b92bac89c45d192faed406275f416d448d793a8a864767b0a60ad453dcd5065'
-$checksum64 = 'a3b71365cff94c0f978cf75d86addb075ea1bb6409055ea0ab359bf057d7898a'
+$url = 'https://releases.hashicorp.com/terraform/1.17.2/terraform_1.17.2_windows_386.zip'
+$url64 = 'https://releases.hashicorp.com/terraform/1.17.2/terraform_1.17.2_windows_amd64.zip'
+$checksum = 'a3a89f2f735affb40e9015b95ce787d12019f1900c84389e2343c52a2823890f'
+$checksum64 = '2244b7a379ea8c4b224a2eab411b7288f41ef36316fca27ae4b51b1cf2a53024'
 
 $unzipLocation = Split-Path -Parent $MyInvocation.MyCommand.Definition
 
